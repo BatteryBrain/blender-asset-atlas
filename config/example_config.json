@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "id": "example-asset-library",
+      "root": "C:/asset-libraries/example",
+      "profile": "REGISTERED_ASSET_BROWSER_LIBRARY",
+      "asset_browser": true,
+      "mode": "blend-directory"
+    },
+    {
+      "id": "example-materials",
+      "root": "C:/asset-libraries/materials",
+      "profile": "FILESYSTEM_MESH_LIBRARY",
+      "asset_browser": false,
+      "mode": "blend-directory"
+    },
+    {
+      "id": "example-decals",
+      "root": "C:/asset-libraries/decals",
+      "profile": "FILESYSTEM_IMAGE_DECAL_SET",
+      "asset_browser": false,
+      "mode": "image-directory"
+    }
+  ]
+}
+

@@ -1,0 +1,45 @@
+# Local configuration and runtime outputs
+config/local_*.json
+work/
+atlas_output/
+previews/
+contact_sheets/
+batch_results/
+
+# Blender and Python state
+__pycache__/
+*.py[cod]
+*.blend
+*.blend1
+*.blend2
+*.blend@
+*.bak
+*.tmp
+*.log
+.venv/
+.pytest_cache/
+
+# Source-library and generated media formats
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.tif
+*.tiff
+*.webp
+*.exr
+*.zip
+*.7z
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials and editor state
+.env
+.env.*
+*.pem
+*.key
+*.token
+.vscode/
+.idea/
+
